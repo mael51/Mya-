@@ -23,3 +23,6 @@ pnpm-debug.log*
 # Fichiers système
 .DS_Store
 Thumbs.db
+
+# Fichiers de base de données
+/backend/mya.db

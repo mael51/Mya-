@@ -3,7 +3,8 @@
 > vite
 
 
-  VITE v7.1.9  ready in 390 ms
+  VITE v7.1.9  ready in 587 ms
 
   ➜  Local:   http://localhost:5173/
   ➜  Network: use --host to expose
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
